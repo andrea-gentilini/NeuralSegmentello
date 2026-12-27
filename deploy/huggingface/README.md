@@ -40,7 +40,7 @@ variable. It does not log in, request paid hardware, or create a subscription.
 Only `andrea-gentilini/NeuralSegmentello` on `cpu-basic` is supported by this
 project-specific helper.
 
-The runtime pins Gradio 6.30.0 and Python 3.12 via the
+The runtime pins Gradio 6.34.0 and Python 3.12 via the
 [Space YAML configuration](https://huggingface.co/docs/hub/spaces-config-reference).
 PyTorch and TorchVision use the official CPU wheel index, following
 [PyTorch's installation instructions](https://github.com/pytorch/pytorch/releases/tag/v2.14.1).
